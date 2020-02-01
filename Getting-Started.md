@@ -11,7 +11,7 @@ TruexAdRenderer for Roku is distributed as a [Brightscript](https://sdkdocs-arch
 ```
 <ComponentLibrary
     id="TruexAdRendererLib"
-    uri="http://s3.amazonaws.com/ctv.truex.com/develop/TruexAdRenderer-Roku-v1.pkg"/>
+    uri="http://ctv.truex.com/develop/TruexAdRenderer-Roku-v1.0.3.pkg"/>
 ````
 
 Since `ComponentLibraries` are loaded on the fly, you'll want to track the `loadStatus` of the library [when your Channel starts up](https://github.com/socialvibe/truex-roku-google-ad-manager-reference-app/blob/master/components/MainScene.brs#L24) so you'll know when it's ready to use.
